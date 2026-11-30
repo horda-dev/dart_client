@@ -1,6 +1,6 @@
 name: horda_client
 description: Connect your Flutter app to backends built with the Horda platform.
-version: 0.32.2
+version: 0.32.3
 homepage: https://github.com/horda-ai/dart_client
 
 environment:
@@ -20,6 +20,7 @@ dependencies:
 dev_dependencies:
   build_runner: ^2.7.0
   flutter_lints: ^6.0.0
+  material_ui: ^1.11.1
   flutter_test:
     sdk: flutter
   json_serializable: ^6.11.0

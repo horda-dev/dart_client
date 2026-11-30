@@ -1,3 +1,7 @@
+## 0.32.3
+
+- **FIX**: Stop importing the deprecated `package:flutter/cupertino.dart`. The default `entityQuery` loading indicator is now a built-in iOS-style spinner in a neutral gray that's visible in light and dark mode.
+
 ## 0.32.2
 
 - **FIX**: Stop `WidgetEntityState` command handling on dispose, so queued commands no longer run on a disposed state.
