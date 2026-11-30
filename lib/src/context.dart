@@ -1,9 +1,8 @@
 import 'package:horda_core/horda_core.dart';
-// CupertinoActivityIndicator only; cupertino_ui would raise the Flutter floor.
-// ignore: deprecated_member_use
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/widgets.dart';
 import 'package:logging/logging.dart';
 
+import 'activity_indicator.dart';
 import 'connection.dart';
 import 'message.dart';
 import 'provider.dart';
@@ -231,7 +230,7 @@ extension EntityViewQueryExtensions on BuildContext {
               return loading ??
                   Container(
                     alignment: Alignment.center,
-                    child: CupertinoActivityIndicator(),
+                    child: const ActivityIndicator(),
                   );
             case EntityQueryState.error:
               return error ??
